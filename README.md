@@ -10,22 +10,22 @@
 
 - Repositories listed: 2
 - Unique topics: 1
-- Total stars: 68
-- Most-starred: [LizabethLi/markdown-to-wechat-converter](https://github.com/LizabethLi/markdown-to-wechat-converter) • ★ 48
+- Total stars: 69
+- Most-starred: [LizabethLi/markdown-to-wechat-converter](https://github.com/LizabethLi/markdown-to-wechat-converter) • ★ 49
 
 Recent updates:
-- Updated in last 7 days: 0
-- Updated in last 30 days: 0
-- Updated in last 90 days: 0
+- Updated in last 7 days: 1
+- Updated in last 30 days: 1
+- Updated in last 90 days: 1
 
 Most recently updated:
-- [LizabethLi/markdown-to-wechat-converter](https://github.com/LizabethLi/markdown-to-wechat-converter) • 2026-09-02
+- [LizabethLi/markdown-to-wechat-converter](https://github.com/LizabethLi/markdown-to-wechat-converter) • 2026-12-14
 - [LizabethLi/Copy2Translate](https://github.com/LizabethLi/Copy2Translate) • 2026-04-23
 
 Top topics:
 - research-ai-plus: 2
 
-_Last updated: 2026-12-13 20:42 UTC
+_Last updated: 2026-12-14 11:50 UTC
 
 Repo growth over time:
 
